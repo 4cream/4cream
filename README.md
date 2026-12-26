@@ -1,10 +1,18 @@
 # Hi there 👋
 
-Frontend developer and Computer Science & Information Security student.
+AI Developer and Computer Science & Information Security student. I build AI agents, the tools around them, and automations for real work.
 
-- 💻 I build fast, accessible web interfaces with React, Next.js, and TypeScript.
-- 🤖 Lately I build AI automations: chat and voice agents connected to e-commerce, using n8n and Retell AI.
-- 🔐 Studying information security and learning Python.
-- 🎨 Background in graphic and UI/UX design.
+## Featured project
 
-**Tech:** JavaScript · TypeScript · React · Next.js · Angular · Tailwind CSS · n8n · Figma
+**[Squadsmith](https://github.com/4cream/squadsmith)** sets up a team of Claude Code subagents in any project, with least-privilege tools, enforced edit limits and a preview before anything is written. I built it with Claude Code, and it is maintained by the same kind of agent team it generates.
+
+## What I do
+
+- 🤖 **AI agents:** multi-agent workflows, skills and plugins for Claude Code.
+- 💬 **AI for sales:** chat and voice agents that talk to leads and connect to e-commerce, using n8n, Shopify and Retell AI.
+- 🖥️ **AI apps:** I am building a desktop study assistant that answers questions about what is on screen and transcribes classes on the device.
+- 🌐 **Web apps:** fast, accessible interfaces with React, Next.js, Astro and TypeScript.
+- 🔐 **Security:** studying information security and learning Python.
+- 🎨 **Design:** background in graphic and UI/UX design.
+
+**Tech:** Claude Code · n8n · Retell AI · TypeScript · React · Next.js · Astro · Python · Tailwind CSS · Figma
