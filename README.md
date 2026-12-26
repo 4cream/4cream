@@ -15,4 +15,4 @@ AI Developer and Computer Science & Information Security student. I build AI age
 - 🔐 **Security:** studying information security, and applying it to AI agents: least privilege, enforced limits and human approval.
 - 🎨 **Design:** background in graphic and UI/UX design.
 
-**Tech:** Claude Code · n8n · Retell AI · TypeScript · React · Next.js · Astro · Python · Tailwind CSS · Figma
+**Tech:** Claude Code · n8n · Retell AI · TypeScript · React · Next.js · Astro · Python · SCSS · Figma
